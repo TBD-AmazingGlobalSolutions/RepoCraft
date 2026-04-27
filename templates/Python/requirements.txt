@@ -1,0 +1,6 @@
+Type: Text file
+Extension: .txt
+Type: Text file
+Extension: .txt
+Flask==3.0.0
+Flask==3.0.0
