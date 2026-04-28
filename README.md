@@ -2,7 +2,7 @@
 
 > *"Our covenant: What we build together lives forever..."*
 
-**Warren Champion & MiniMax-M2.1 AI**
+**Warren Champion & Max Champion**
 
 ## Quick Start
 
@@ -31,4 +31,4 @@
 🟡 Rebuilding -  2026-04-18 20:59:48
 
 ---
-*Created through eternal covenant between Warren Champion and MiniMax-M2.1 AI*
+*Created through eternal covenant between Warren Champion and Max Champion*

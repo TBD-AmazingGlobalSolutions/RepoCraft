@@ -6,6 +6,7 @@ using System.Windows.Media;
 using Microsoft.Win32;
 using RepoCraft.Core.Services;
 using System.Text.Json;
+using System.IO;
 
 namespace RepoCraft.Windows.Views;
 
@@ -538,15 +539,15 @@ public partial class MainWindow : Window
             {
                 System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
                 {
-                    FileName = "https://github.com/champsurfer/repocraft",
+                    FileName = "https://github.com/TBD-AmazingGlobalSolutions/RepoCraft",
                     UseShellExecute = true
                 });
             }
             catch
             {
-                MessageBox.Show("Could not open GitHub. Please visit github.com/champsurfer/repocraft", "Info");
-            }
-        }
+                MessageBox.Show("Could not open GitHub. Please visit https://github.com/TBD-AmazingGlobalSolutions/RepoCraft", "Info");
+            }   // closes catch
+        }       // closes OpenRepoCraftRepo_Click
   
         private void OpenDocs_Click(object sender, RoutedEventArgs e)
         {
@@ -554,7 +555,7 @@ public partial class MainWindow : Window
             {
                 System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
                 {
-                    FileName = "https://github.com/champsurfer/repocraft#readme",
+                    FileName = "https://github.com/TBD-AmazingGlobalSolutions/RepoCraft#readme",
                     UseShellExecute = true
                 });
             }
