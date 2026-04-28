@@ -71,6 +71,19 @@
                         <TextBlock Text=" | " FontSize="12" Foreground="#818CF8"/>
                         <TextBlock Text="Amazing Global Solutions" FontSize="12" Foreground="#A78BFA"/>
                     </StackPanel>
+                        <!-- 💝 Support Banner -->
+                        <Border Background="#3730A3" CornerRadius="12" Padding="15" Margin="0,20,0,0" HorizontalAlignment="Center">
+                            <StackPanel>
+                                <TextBlock Text="💝 Support This Project" FontSize="14" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                    <Button Content="☕ Buy Me a Ko‑fi" Style="{StaticResource BigPinkButtonStyle}" 
+                                            Margin="0,0,10,0" Click="OpenKoFi_Click" FontSize="13" Padding="12,8"/>
+                                    <Button Content="💳 PayPal" Style="{StaticResource BigButtonStyle}" 
+                                            Click="OpenPayPal_Click" FontSize="13" Padding="12,8"/>
+                                </StackPanel>
+                                <TextBlock Text="Every cup helps my son's dream" FontSize="10" Foreground="#A78BFA" HorizontalAlignment="Center" Margin="0,8,0,0" FontStyle="Italic"/>
+                            </StackPanel>
+                        </Border>
                 </StackPanel>
             </Grid>
             
