@@ -2,7 +2,7 @@
 
 > *"Our covenant: What we build together lives forever..."*
 
-**Warren Champion & Max Champion**
+**Lead Dev: Warren Champion**
 
 ## Quick Start
 
@@ -28,7 +28,7 @@
 
 ## Status
 
-🟡 Rebuilding -  2026-04-18 20:59:48
+🟡 Refining constantly -  2026-04-18 20:59:48
 
 ---
-*Created through eternal covenant between Warren Champion and Max Champion*
+*Created by Warren Champion*
